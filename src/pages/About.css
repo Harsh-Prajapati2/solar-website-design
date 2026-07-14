@@ -1,0 +1,274 @@
+.about-page-premium {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+/* 1. Cinematic Hero Section */
+.about-hero-cinematic {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 140px;
+  padding-bottom: 60px;
+}
+
+.about-hero-bg {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  z-index: 1;
+}
+
+.about-hero-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  animation: slow-pan-up 30s linear infinite alternate;
+}
+
+@keyframes slow-pan-up {
+  0% { object-position: 50% 100%; transform: scale(1.05); }
+  100% { object-position: 50% 0%; transform: scale(1.05); }
+}
+
+.about-hero-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(to right, rgba(5,5,5,1) 0%, rgba(5,5,5,0.7) 50%, rgba(5,5,5,0.2) 100%);
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 800px;
+}
+
+.about-title-massive {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: var(--text-main);
+  margin-top: 16px;
+}
+
+/* 2. Editorial Mission Section */
+.about-editorial-section {
+  padding: 120px 32px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.editorial-mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.mission-text-large {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+  color: var(--text-main);
+  padding-right: 40px;
+}
+
+.mission-text-detailed p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.mission-text-detailed p:last-child {
+  margin-bottom: 0;
+}
+
+/* 3. Impact Stats Section */
+.impact-stats-section {
+  padding: 100px 0;
+  background: rgba(255,255,255,0.01);
+}
+
+.stats-grid-premium {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.stat-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.stat-giant {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 5rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--text-main);
+}
+
+.stat-label {
+  font-family: 'Sora', monospace;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+}
+
+/* 4. Leadership Section */
+.leadership-section {
+  padding: 120px 32px;
+}
+
+.leadership-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.leadership-header h2 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.leader-card {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.leader-img-wrapper {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.leader-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  filter: grayscale(20%);
+  transition: all 0.5s ease;
+}
+
+.leader-card:hover .leader-img {
+  filter: grayscale(0%);
+  transform: scale(1.03);
+}
+
+.leader-info {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.leader-info h3 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.leader-role {
+  font-family: 'Sora', monospace;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.leader-info p {
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+/* 5. Join Mission CTA */
+.join-mission-section {
+  padding: 0 32px 120px;
+}
+
+.join-content {
+  padding: 80px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.join-content::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-saffron), transparent);
+  opacity: 0.7;
+}
+
+.join-content h2 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+
+.join-content p {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-btn {
+  font-size: 1.1rem;
+  padding: 18px 40px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .editorial-mission-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .mission-text-large {
+    padding-right: 0;
+    font-size: 2rem;
+  }
+  
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-grid-premium {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  
+  .about-hero-cinematic {
+    text-align: center;
+  }
+  
+  .about-hero-overlay {
+    background: linear-gradient(to top, rgba(5,5,5,1) 0%, rgba(5,5,5,0.7) 50%, rgba(5,5,5,0.3) 100%);
+  }
+  
+  .leader-img-wrapper {
+    height: 300px;
+  }
+}

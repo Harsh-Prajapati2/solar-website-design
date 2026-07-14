@@ -1,0 +1,395 @@
+.services-page-premium {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+/* 1. Cinematic Hero Section */
+.services-hero-cinematic {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 140px;
+  padding-bottom: 60px;
+}
+
+.services-hero-bg {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  z-index: 1;
+}
+
+.services-hero-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  animation: slow-pan-left 30s linear infinite alternate;
+}
+
+@keyframes slow-pan-left {
+  0% { object-position: 100% 50%; transform: scale(1.05); }
+  100% { object-position: 0% 50%; transform: scale(1.05); }
+}
+
+.services-hero-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(to right, rgba(5,5,5,1) 0%, rgba(5,5,5,0.7) 40%, rgba(5,5,5,0.2) 100%);
+}
+
+.services-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 800px;
+}
+
+.services-title-massive {
+  font-size: clamp(3rem, 5.5vw, 5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  color: var(--text-main);
+  margin-top: 16px;
+  margin-bottom: 24px;
+}
+
+.services-hero-subtitle {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+/* 2. Product Lines */
+.product-lines-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-line-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.product-line-text {
+  padding: 120px 40px;
+  display: flex;
+  justify-content: flex-end; /* Align towards center */
+}
+
+.reverse-text {
+  justify-content: flex-start;
+}
+
+.pl-text-wrapper {
+  max-width: 550px;
+}
+
+.pl-category {
+  font-family: 'Sora', monospace;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.pl-text-wrapper h2 {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-bottom: 24px;
+  line-height: 1.1;
+}
+
+.pl-text-wrapper p {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.pl-subsidy-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px;
+  background: rgba(255,153,51,0.05);
+  border: 1px solid rgba(255,153,51,0.2);
+  border-radius: 16px;
+}
+
+.pl-subsidy-alert i {
+  font-size: 1.5rem;
+  margin-top: 4px;
+}
+
+.pl-subsidy-alert strong {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.pl-subsidy-alert span {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.pl-features-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pl-features-list li {
+  font-size: 1.1rem;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.product-line-image {
+  height: 100%;
+  min-height: 600px;
+  width: 100%;
+}
+
+.product-line-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 3. Hardware Ecosystem */
+.hardware-ecosystem-section {
+  padding: 120px 0;
+}
+
+.hardware-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.hardware-header h2 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.hardware-header p {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+}
+
+.hardware-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+.hardware-card {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hw-image-container {
+  width: 100%;
+  height: 350px;
+  background: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hw-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.hardware-card:hover .hw-img {
+  transform: scale(1.05);
+}
+
+.hw-info {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.hw-info h3 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.hw-info p {
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 1.05rem;
+  margin-bottom: 32px;
+}
+
+.hw-spec {
+  margin-top: auto;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.hw-spec-val {
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.hw-spec-lbl {
+  font-family: 'Sora', monospace;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+/* 4. Deployment Process */
+.process-section {
+  padding: 120px 0;
+  background: rgba(255,255,255,0.01);
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.process-header {
+  margin-bottom: 80px;
+}
+
+.process-header h2 {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.process-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.process-step {
+  display: flex;
+  flex-direction: column;
+}
+
+.step-number {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 24px;
+  opacity: 0.3;
+}
+
+.step-content {
+  padding: 32px;
+  height: 100%;
+}
+
+.step-content h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.step-content p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* 5. Services CTA */
+.services-cta-section {
+  padding: 0 32px 120px;
+}
+
+.services-cta-content {
+  padding: 80px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.services-cta-content::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-saffron), transparent);
+  opacity: 0.7;
+}
+
+.services-cta-content h2 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+
+.services-cta-content p {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .product-line-block, .reverse-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .product-line-image {
+    min-height: 400px;
+    order: -1;
+  }
+  
+  .product-line-text {
+    padding: 60px 32px;
+    justify-content: flex-start;
+  }
+  
+  .hardware-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .process-timeline {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-hero-cinematic {
+    text-align: center;
+  }
+  
+  .services-hero-overlay {
+    background: linear-gradient(to top, rgba(5,5,5,1) 0%, rgba(5,5,5,0.7) 50%, rgba(5,5,5,0.3) 100%);
+  }
+  
+  .process-timeline {
+    grid-template-columns: 1fr;
+  }
+  
+  .pl-text-wrapper h2 {
+    font-size: 2.5rem;
+  }
+}
