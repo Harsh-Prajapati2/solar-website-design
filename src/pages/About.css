@@ -12,12 +12,14 @@
   align-items: center;
   padding-top: 140px;
   padding-bottom: 60px;
+  overflow: hidden;
 }
 
 .about-hero-bg {
   position: absolute;
   top: 0; left: 0; width: 100%; height: 100%;
   z-index: 1;
+  overflow: hidden;
 }
 
 .about-hero-img {
@@ -55,8 +57,11 @@
 
 /* 2. Editorial Mission Section */
 .about-editorial-section {
-  padding: 120px 32px;
+  padding: 180px 32px 120px 32px;
   border-bottom: 1px solid rgba(255,255,255,0.05);
+  position: relative;
+  z-index: 10;
+  background-color: #090d16; /* Match the --bg-sky background to cover the absolute hero image */
 }
 
 .editorial-mission-grid {
@@ -239,6 +244,10 @@
 
 /* Responsive */
 @media (max-width: 1024px) {
+  .about-editorial-section {
+    padding: 120px 24px 80px 24px;
+  }
+
   .editorial-mission-grid {
     grid-template-columns: 1fr;
     gap: 40px;
